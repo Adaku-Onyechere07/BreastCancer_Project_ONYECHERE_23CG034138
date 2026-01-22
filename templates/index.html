@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breast Cancer Prediction System</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .app-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .app-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .app-title {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .app-subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .form-section {
+            margin-bottom: 30px;
+        }
+
+        .prediction-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-label {
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .form-input {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        .form-actions {
+            grid-column: 1 / -1;
+            text-align: center;
+        }
+
+        .predict-button {
+            padding: 12px 30px;
+            background: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .predict-button:hover {
+            background: #2980b9;
+        }
+
+        .result-section {
+            text-align: center;
+        }
+
+        .result-card {
+            padding: 20px;
+            background: #ecf0f1;
+            border-radius: 8px;
+        }
+
+        .result-title {
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .result-text {
+            font-size: 16px;
+            color: #333;
+        }
+
+        .app-footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+
+    <header class="app-header">
+        <h1 class="app-title">Breast Cancer Prediction System</h1>
+        <p class="app-subtitle">Predict whether a tumor is benign or malignant</p>
+    </header>
+
+    <section class="form-section">
+        <form class="prediction-form">
+            <div class="form-group">
+                <label class="form-label">Radius Mean</label>
+                <input type="number" step="any" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Texture Mean</label>
+                <input type="number" step="any" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Perimeter Mean</label>
+                <input type="number" step="any" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Area Mean</label>
+                <input type="number" step="any" class="form-input">
+            </div>
+
+            <div class="form-actions">
+                <button class="predict-button">Predict Result</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="result-section">
+        <div class="result-card">
+            <h2 class="result-title">Prediction Result</h2>
+            <p class="result-text">Result will be displayed here</p>
+        </div>
+    </section>
+
+    <footer class="app-footer">
+        Educational use only
+    </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+Name: ONYECHERE ADAKU
+Matric Number: 23CG034138
+Model Persistence Method Used: Joblib
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Live URL: 
+GitHub Repository Link: https://github.com/Adaku-Onyechere07/BreastCancer_Project_ONYECHERE_23CG034138.git
